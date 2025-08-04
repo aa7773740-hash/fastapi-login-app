@@ -5,7 +5,8 @@ from sqlalchemy.orm import sessionmaker
 
 
 # Database URL
-SQLALCHEMY_DATABASE_URL = "postgresql://postgres:admin123@localhost:5432/login"
+SQLALCHEMY_DATABASE_URL = "postgresql://postgres:fGKkxBTKALZjDLbFUDKPkWJijAVaykeT@maglev.proxy.rlwy.net:21763/railway"
+
 
 
 # Engine 
@@ -22,4 +23,5 @@ def get_db():
     try:
         yield db
     finally:
+
         db.close()
